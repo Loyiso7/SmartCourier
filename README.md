@@ -1,4 +1,3 @@
-
 # SmartCourier
 
 A Windows desktop application that connects **buyers**, **couriers** and **store owners** so that everyone can see where a delivery stands. Built in Delphi (VCL) with a Microsoft Access database.
@@ -48,10 +47,10 @@ Online buyers often don't know where their parcel is or whom to contact. Courier
 Demo accounts (test data only). Choose the matching user type on the login screen.
 
 | User type | Username | Password |
-|-----------|----------|----------|
-| Buyer     | Jillana  | `tI7/%"4EAXtY>wXD` |
-| Delivery  | Andi     | `wF2!!FC'f` |
-|Store owner| Pierson  | ``rS0}.\|`RuI`` |
+|---|---|---|
+| Buyer | Jillana | `tI7/%"4EAXtY>wXD` |
+| Delivery Person | Andi | `wF2!!FC'f` |
+| Store owner | Pierson | ``rS0}.\|`RuI`` |
 
 The administrator password is `CHANGE_ME`. The intro videos are not included.
 
@@ -68,4 +67,4 @@ Open `SmartCourier_p.dproj` (VCL and TeeChart are required) and press F9.
 
 ## Author
 
-**Loyiso Xalisa**, Mathematical and Computer Science Student
+**Loyiso Xalisa**, student at Sol Plaatje University, Kimberley, South Africa. I want to become a software or cloud engineer and build applications that society needs.

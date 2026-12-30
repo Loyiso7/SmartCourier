@@ -53,7 +53,7 @@ Demo accounts (test data only). Choose the matching user type on the login scree
 | Store owner | Pierson | ``rS0}.\|`RuI`` |
 
 The administrator password is `CHANGE_ME`. The intro videos are not included.
-
+**To Access the administrators page during runtime, you should click on the yellow A. It will request an administrators password and you will enter the password above to gain access.**
 ### With Delphi
 
 Open `SmartCourier_p.dproj` (VCL and TeeChart are required) and press F9.
@@ -67,4 +67,4 @@ Open `SmartCourier_p.dproj` (VCL and TeeChart are required) and press F9.
 
 ## Author
 
-**Loyiso Xalisa**, student at Sol Plaatje University, Kimberley, South Africa. I want to become a software or cloud engineer and build applications that society needs.
+**Loyiso Xalisa**, student at Sol Plaatje University, Kimberley, South Africa. I want to become a Software Developer.
